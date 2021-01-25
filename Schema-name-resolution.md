@@ -13,3 +13,5 @@ Schemas are stored with each namespace component as a folder name, so schema wit
   │               └── Payment.avsc
   └── ...
 ```
+
+For more details please check [`Avrora.Storage.File`](https://github.com/Strech/avrora/blob/master/lib/avrora/storage/file.ex) module
